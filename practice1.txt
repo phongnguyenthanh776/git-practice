@@ -1,1 +1,1 @@
-Nội dung file practice1.txt
+File cho staging + commit
